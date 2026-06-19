@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;400;600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #09090b;
+  color: #f4f4f5;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-tech {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Custom visual scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121214;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ffcc;
+}
+
+/* Pulsing network node glow animation */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+.network-glow {
+  animation: pulse-glow 3s infinite ease-in-out;
+}
+
+/* Neon Glow utilities */
+.glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.5), 0 0 20px rgba(0, 255, 204, 0.2);
+}
+
+.glow-blue {
+  text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+.glow-red {
+  text-shadow: 0 0 10px rgba(255, 51, 102, 0.5);
+}
+
+.box-glow-cyan {
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.25);
+  border: 1px solid rgba(0, 255, 204, 0.4);
+}
+
+.box-glow-red {
+  box-shadow: 0 0 15px rgba(255, 51, 102, 0.25);
+  border: 1px solid rgba(255, 51, 102, 0.4);
+}
